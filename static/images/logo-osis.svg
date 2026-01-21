@@ -1,0 +1,31 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- OSIS Logo SVG -->
+    <defs>
+        <linearGradient id="osisGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#4f46e5;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Outer Circle -->
+    <circle cx="25" cy="25" r="24" fill="url(#osisGradient)" stroke="#ffffff" stroke-width="2"/>
+    
+    <!-- Inner Shield Shape -->
+    <path d="M25 5 L35 12 L35 30 C35 35 30 40 25 42 C20 40 15 35 15 30 L15 12 Z" fill="#ffffff" opacity="0.9"/>
+    
+    <!-- OSIS Text -->
+    <text x="25" y="20" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#2563eb">OSIS</text>
+    
+    <!-- School Building Icon -->
+    <g transform="translate(20, 24)">
+        <rect x="0" y="4" width="10" height="8" fill="#2563eb"/>
+        <polygon points="0,4 5,0 10,4" fill="#2563eb"/>
+        <rect x="2" y="6" width="2" height="4" fill="#ffffff"/>
+        <rect x="6" y="6" width="2" height="4" fill="#ffffff"/>
+        <rect x="4" y="8" width="2" height="4" fill="#ffffff"/>
+    </g>
+    
+    <!-- Stars -->
+    <polygon points="12,10 13,13 16,13 13.5,15 14.5,18 12,16 9.5,18 10.5,15 8,13 11,13" fill="#ffffff" opacity="0.7"/>
+    <polygon points="38,10 39,13 42,13 39.5,15 40.5,18 38,16 35.5,18 36.5,15 34,13 37,13" fill="#ffffff" opacity="0.7"/>
+</svg>

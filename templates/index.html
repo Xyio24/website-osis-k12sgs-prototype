@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+
+{% block title %}Home - OSIS{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="hero" class="hero-section">
+    <!--div class="hero-background" style="background-image: url('{{ url_for('static', filename='images/bg.png') }}');">
+        <div class="glass-layer"></div> 
+    </div-->
+    <div class="hero-overlay" style="background-image: url('{{ url_for('static', filename='images/bg.png') }}');"></div>
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+            <div class="col-12 text-center text-white">
+                <h1 class="hero-title display-2 fw-bold mb-4 animate-fade-up">OSIS SMK NEGERI 2 SINGOSARI</h1>
+                <p class="hero-subtitle lead mb-5 animate-fade-up-delay">Organisasi Siswa Intra Sekolah yang Mengembangkan Potensi dan Kreativitas Siswa</p>
+                <a href="{{ url_for('about') }}" class="btn btn-primary btn-lg px-5 py-3 animate-fade-up-delay-2">
+                    Pelajari Lebih Lanjut
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Overview Section -->
+<section id="overview" class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Tentang OSIS</h2>
+                <p class="lead text-muted">Organisasi Siswa Intra Sekolah yang berdedikasi untuk kemajuan sekolah</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm hover-card interactive-card tilt-on-hover" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-body text-center p-4">
+                        <div class="icon-box mb-3 floating-animation">
+                            <i class="fas fa-users fa-3x text-primary bounce-on-hover"></i>
+                        </div>
+                        <h5 class="card-title">Organisasi Siswa</h5>
+                        <p class="card-text text-muted text-reveal">Wadah untuk mengembangkan kepemimpinan dan kreativitas siswa dalam berbagai kegiatan sekolah.</p>
+                        <!--div class="progress mt-3" style="height: 5px;">
+                            <div class="progress-bar bg-primary" role="progressbar" style="width: 95%" data-counter="95"></div>
+                        </div-->
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm hover-card interactive-card tilt-on-hover" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-body text-center p-4">
+                        <div class="icon-box mb-3 floating-animation" style="animation-delay: 1s;">
+                            <i class="fas fa-lightbulb fa-3x text-warning bounce-on-hover"></i>
+                        </div>
+                        <h5 class="card-title">Inovasi Program</h5>
+                        <p class="card-text text-muted text-reveal">Menciptakan program-program inovatif yang bermanfaat untuk kemajuan sekolah dan pengembangan siswa.</p>
+                        <!--div class="progress mt-3" style="height: 5px;">
+                            <div class="progress-bar bg-warning" role="progressbar" style="width: 88%" data-counter="88"></div>
+                        </div-->
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm hover-card interactive-card tilt-on-hover" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-body text-center p-4">
+                        <div class="icon-box mb-3 floating-animation" style="animation-delay: 2s;">
+                            <i class="fas fa-trophy fa-3x text-success bounce-on-hover"></i>
+                        </div>
+                        <h5 class="card-title">Prestasi</h5>
+                        <p class="card-text text-muted text-reveal">Meraih berbagai prestasi dalam kompetisi dan kegiatan ekstrakurikuler tingkat regional dan nasional.</p>
+                        <!--div class="progress mt-3" style="height: 5px;">
+                            <div class="progress-bar bg-success" role="progressbar" style="width: 92%" data-counter="92"></div>
+                        </div-->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Links Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Jelajahi OSIS</h2>
+                <p class="lead text-muted">Kenali lebih dalam tentang struktur dan program-program kami</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <a href="{{ url_for('program_kerja') }}" class="text-decoration-none">
+                    <div class="quick-link-card text-center p-4 pulse-glow interactive-card morphing-button" data-aos="zoom-in" data-aos-delay="100">
+                        <i class="fas fa-calendar-alt fa-2x text-primary mb-3 bounce-on-hover"></i>
+                        <h5 class="gradient-text">Program Kerja</h5>
+                        <p class="text-muted small text-reveal">Lihat program-program yang telah dan akan dilaksanakan</p>
+                        <div class="mt-2">
+                            <span class="badge bg-primary">8+ Program</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <a href="{{ url_for('struktur_organisasi') }}" class="text-decoration-none">
+                    <div class="quick-link-card text-center p-4 pulse-glow interactive-card morphing-button" data-aos="zoom-in" data-aos-delay="200">
+                        <i class="fas fa-sitemap fa-2x text-info mb-3 bounce-on-hover"></i>
+                        <h5 class="gradient-text">Struktur Organisasi</h5>
+                        <p class="text-muted small text-reveal">Kenali pengurus OSIS dan struktur organisasi</p>
+                        <div class="mt-2">
+                            <span class="badge bg-info">25+ Anggota</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <a href="{{ url_for('sekbid') }}" class="text-decoration-none">
+                    <div class="quick-link-card text-center p-4 pulse-glow interactive-card morphing-button" data-aos="zoom-in" data-aos-delay="300">
+                        <i class="fas fa-layer-group fa-2x text-warning mb-3 bounce-on-hover"></i>
+                        <h5 class="gradient-text">Seksi Bidang</h5>
+                        <p class="text-muted small text-reveal">Pelajari berbagai seksi bidang dalam OSIS</p>
+                        <div class="mt-2">
+                            <span class="badge bg-warning text-dark">10 Sekbid</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <a href="{{ url_for('about') }}" class="text-decoration-none">
+                    <div class="quick-link-card text-center p-4 pulse-glow interactive-card morphing-button" data-aos="zoom-in" data-aos-delay="400">
+                        <i class="fas fa-info-circle fa-2x text-success mb-3 bounce-on-hover"></i>
+                        <h5 class="gradient-text">About Us</h5>
+                        <p class="text-muted small text-reveal">Informasi lengkap tentang sejarah dan visi misi</p>
+                        <div class="mt-2">
+                            <span class="badge bg-success">10+ Tahun</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
